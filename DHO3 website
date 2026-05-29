@@ -1,0 +1,517 @@
+(% style="text-align:center" %)
+(% style="color:#27ae60; font-size:20px" %)**Safety Leadership Team**
+
+(% style="text-align:center" %)
+(((
+(% style="text-align:center" %)
+ 
+
+
+{{transclude name="HyperBadge" args="username=tabaross|firstname=Tabatha|jobtitle=Sub Regional WHS Manager||showjobtitle=1|color=Blue|size=1|fontsize=15"/}}
+
+
+
+(((
+(% style="text-align:center" %)
+(% style="color:#27ae60; font-size:20px" %)**WHS Specialist DHO3**
+
+(% style="text-align:center" %)
+(((
+(% style="text-align:center" %)
+ 
+
+
+
+
+{{transclude name="HyperBadge" args="username=jamesmza|firstname=Andrea|jobtitle=WHS Specialist|showjobtitle=1|color=Blue|size=1"/}}
+
+{{transclude name="HyperBadge" args="username=leodenzo|firstname=Leon Denzel|jobtitle=WHS Specialist |showjobtitle=1|color=Blue|size=1"/}}
+
+{{transclude name="HyperBadge" args="username=jesuboru|firstname=Jesus|jobtitle=WHS Super Specialist |showjobtitle=1|color=Gold|size=1"/}}
+
+
+(% style="text-align:center" %)
+(% style="color:#27ae60; font-size:20px" %)**WHS Specialist DHO8**
+
+(% style="text-align:center" %)
+(((
+(% style="text-align:center" %)
+ 
+
+
+{{transclude name="HyperBadge" args="username=sanchmjr|firstname=MJ |jobtitle=WHS Specialist|showjobtitle=1|color=Blue|size=1"/}}
+
+{{transclude name="HyperBadge" args="username=mukasugv|firstname=Violette Denzel|jobtitle=WHS Specialist |showjobtitle=1|color=Blue|size=1"/}}
+
+
+(% style="text-align: left;" %)
+(% style="font-size:15.0pt" %)**Most of the work will appear in Austin**(%%)
+**Amazon Austin: [[https:~~/~~/na.ehs-amazon.com/home>>url:https://na.ehs-amazon.com/home]]**
+**//__Notes__//**
+
+(% style="text-align: left;" %)
+(% style="color:#27ae60; font-size:10.5pt" %)Please make sure to use "Calendar tab" when looking for due Austin actions. Make sure you select filter status with "In progress" and "Not Started" . Please also make sure to have "Assigned to" filters select all the following: "Assigned to me", "Assigned to my group" ,and "Assigned to my site".(%%)
+\\(% style="color:#27ae60" %)To add permissions go to the left side and click permissions.
+
+
+
+(% style="text-align: left;" %)
+(% style="color:#27ae60" %)Safety specialist do always the "Regulatory" portion. Area Managers do everything else. It's worth nothing that on the investigation portion, please upload any video footage or IRF (Initial Report Form).(%%)
+(% style="font-size:16.5pt" %)**Tickets for the following department**
+
+(% style="text-align: left;" %)
+**I.T.:** [[https:~~/~~/amazonots.service-now.com/esc>>url:https://amazonots.service-now.com/esc]]
+
+(% style="text-align: left;" %)
+**Non-inventory:** [[https:~~/~~/t.corp.amazon.com/create/copy/V1745961826>>url:https://t.corp.amazon.com/create/copy/V1745961826]]
+
+(% style="text-align: left;" %)
+**RME:** [[https:~~/~~/t.corp.amazon.com/create/copy/V993926293>>url:https://t.corp.amazon.com/create/copy/V993926293]]
+
+(% style="text-align: left;" %)
+**Zappos Ticket:** [[https:~~/~~/sim.amazon.com/issues/create?template=39f3b184-c077-4dae-9ace-3b7dfed0e09a>>url:https://sim.amazon.com/issues/create?template=39f3b184-c077-4dae-9ace-3b7dfed0e09a]]
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:15.0pt" %)**DHO3 Roster **(% style="font-size:10.5pt" %)**(includes active, leave of absence, or exempt) (Include employee type AMZN, TEMP, or Third Party)**
+
+(% style="text-align: left;" %)
+[[https:~~/~~/fclm-portal.amazon.com/employee/employeeRoster?reportFormat=HTML&warehouseId=DHO3&employeeStatusActive=true&_employeeStatusActive=on&_employeeStatusLeaveOfAbsence=on&_employeeStatusExempt=on&employeeTypeAmzn=true&_employeeTypeAmzn=on&employeeTypeTemp=true&_employeeTypeTemp=on&employeeType3Pty=true&_employeeType3Pty=on&Photo=Photo&Employee+ID=Employee+ID&User+ID=User+ID&Employee+Name=Employee+Name&Badge+Barcode+ID=Badge+Barcode+ID&Department+ID=Department+ID&Employment+Start+Date=Employment+Start+Date&Employment+Type=Employment+Type&Employee+Status=Employee+Status&Manager+Name=Manager+Name&Temp+Agency+Code=Temp+Agency+Code&hideColumns=Job+Title%2CManagement+Area+ID%2CShift+Pattern%2CBadge+RFID%2CExempt&submit=true>>https://fclm-portal.amazon.com/employee/employeeRoster?reportFormat=HTML&warehouseId=DHO3&employeeStatusActive=true&_employeeStatusActive=on&_employeeStatusLeaveOfAbsence=on&_employeeStatusExempt=on&employeeTypeAmzn=true&_employeeTypeAmzn=on&employeeTypeTemp=true&_employeeTypeTemp=on&employeeType3Pty=true&_employeeType3Pty=on&Photo=Photo&Employee+ID=Employee+ID&User+ID=User+ID&Employee+Name=Employee+Name&Badge+Barcode+ID=Badge+Barcode+ID&Department+ID=Department+ID&Employment+Start+Date=Employment+Start+Date&Employment+Type=Employment+Type&Employee+Status=Employee+Status&Manager+Name=Manager+Name&Temp+Agency+Code=Temp+Agency+Code&hideColumns=Job+Title%2CManagement+Area+ID%2CShift+Pattern%2CBadge+RFID%2CExempt&submit=true]]
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:16.5pt" %)**For Labor Tracking use FCLM**(%%)
+[[https:~~/~~/fclm-portal.amazon.com/?warehouseId=ABQ1>>https://fclm-portal.amazon.com/?warehouseId=ABQ1]]
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:19.5pt" %)**Staffing Command Center**
+
+(% style="text-align: left;" %)
+[[https:~~/~~/logistics.amazon.com/station/dashboard/overviewv2>>url:https://logistics.amazon.com/station/dashboard/overviewv2]]
+
+(% style="text-align: left;" %)
+(% style="background-color:#2ecc71" %)**Staffing Command Center can help you identify headcount. If you need access to this please contact your operation manager onsite. PLEASE ALSO MAKE SURE YOU ARE CONNECTED TO VPN TO ACCESS. **
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:18.0pt" %)**Quip / Spreadsheets**
+
+
+(% style="text-align: left;" %)
+**Near Miss Schedule: [[https:~~/~~/quip-amazon.com/sn8EA2ujpgLW/DHO3-Near-MissCompass-AuditSEW-Owners#temp:C:CMV119997e2f9fe4d8288c567109>>https://quip-amazon.com/sn8EA2ujpgLW/DHO3-Near-MissCompass-AuditSEW-Owners#temp:C:CMV119997e2f9fe4d8288c567109]]**
+
+
+(% style="text-align: left;" %)
+(% style="font-size:19.5pt" %)**Amazon Quick**
+
+(% style="text-align: left;" %)
+**Risk Based Inspection (RBI) and Area Readiness Checklist (ARC): [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/55415988-cc9d-4a0c-9c4a-2a08d030bedb/sheets/55415988-cc9d-4a0c-9c4a-2a08d030bedb_284190df-44f4-4c79-b847-d91c5ae27a89>>url:https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/55415988-cc9d-4a0c-9c4a-2a08d030bedb/sheets/55415988-cc9d-4a0c-9c4a-2a08d030bedb_284190df-44f4-4c79-b847-d91c5ae27a89]]**
+
+(% style="text-align: left;" %)
+**SIR and RIR: [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/b0f4ab47-c3dd-43d8-bdb0-318d4dce320f/sheets/b0f4ab47-c3dd-43d8-bdb0-318d4dce320f_f985eb86-a0db-4260-989f-9afef0f54cca>>https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/b0f4ab47-c3dd-43d8-bdb0-318d4dce320f/sheets/b0f4ab47-c3dd-43d8-bdb0-318d4dce320f_f985eb86-a0db-4260-989f-9afef0f54cca]]**
+
+(% style="text-align: left;" %)
+**Austin Injury Data for Recordables Count: [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/a808ac4a-f5f5-4f29-af37-8783c1e77e52>>url:https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/a808ac4a-f5f5-4f29-af37-8783c1e77e52]]**
+
+(% style="text-align: left;" %)
+**EPI2.0 - Overall Scores: [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/040d8ad1-344c-4a44-bac9-22e72c2713e5/sheets/040d8ad1-344c-4a44-bac9-22e72c2713e5_f7794967-2be8-4bd9-a685-f78d2a385c8d>>url:https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/040d8ad1-344c-4a44-bac9-22e72c2713e5/sheets/040d8ad1-344c-4a44-bac9-22e72c2713e5_f7794967-2be8-4bd9-a685-f78d2a385c8d]]**
+
+(% style="text-align: left;" %)
+**iCare Dashboard: [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/a5ae684f-fc66-4ad6-a766-7d822c73ee46/sheets/a5ae684f-fc66-4ad6-a766-7d822c73ee46_bfb15a2b-a975-4e86-af34-9b719a5412af?state=hashArgs%23&isauthcode=true>>https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/a5ae684f-fc66-4ad6-a766-7d822c73ee46/sheets/a5ae684f-fc66-4ad6-a766-7d822c73ee46_bfb15a2b-a975-4e86-af34-9b719a5412af?state=hashArgs%23&isauthcode=true]]**
+
+(% style="text-align: left;" %)
+**GTDR Global Load Quality Defect Dashboard:** [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/dc4705eb-b3b1-4131-b1a9-c0515eee8b77/sheets/dc4705eb-b3b1-4131-b1a9-c0515eee8b77_0fd72055-549e-479a-92ea-4e7245dd250d>>url:https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/dc4705eb-b3b1-4131-b1a9-c0515eee8b77/sheets/dc4705eb-b3b1-4131-b1a9-c0515eee8b77_0fd72055-549e-479a-92ea-4e7245dd250d]]
+
+(% style="text-align: left;" %)
+**Cross Training & Job Rotation Performance: [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/e7cd4f02-4fe1-4b7e-93dd-96c4bd69b0ba/sheets/e7cd4f02-4fe1-4b7e-93dd-96c4bd69b0ba_5be0c183-d7b4-4eb1-b89b-6ce0f3bd1a29?#>>url:https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/e7cd4f02-4fe1-4b7e-93dd-96c4bd69b0ba/sheets/e7cd4f02-4fe1-4b7e-93dd-96c4bd69b0ba_5be0c183-d7b4-4eb1-b89b-6ce0f3bd1a29?]]**
+
+(% style="text-align: left;" %)
+**Job Rotation Performance: [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/1b19f058-75af-43dc-9735-c84bf414550a>>url:https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/1b19f058-75af-43dc-9735-c84bf414550a]]**
+
+(% style="text-align: left;" %)
+**Root Cause Analysis: [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/7fbdd067-6762-4d31-9574-fceb0c0ee988/sheets/7fbdd067-6762-4d31-9574-fceb0c0ee988_bab44417-6c2e-4bde-b8ff-8ca9a0e96d4d>>url:https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/7fbdd067-6762-4d31-9574-fceb0c0ee988/sheets/7fbdd067-6762-4d31-9574-fceb0c0ee988_bab44417-6c2e-4bde-b8ff-8ca9a0e96d4d]]**
+
+(% style="text-align: left;" %)
+**Dragonfly Summary: [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/cf726990-f074-4e44-9ef4-e5c8090be472/sheets/cf726990-f074-4e44-9ef4-e5c8090be472_226d4d35-c4d3-4eaa-aac0-0eeb291c6410>>url:https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/cf726990-f074-4e44-9ef4-e5c8090be472/sheets/cf726990-f074-4e44-9ef4-e5c8090be472_226d4d35-c4d3-4eaa-aac0-0eeb291c6410]]**
+
+(% style="text-align: left;" %)
+**CAST 3 Training for Excel: [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/accounts/764946308314/dashboards/56be8627-f564-49cb-a3ba-1bbcb9d233cc/sheets/56be8627-f564-49cb-a3ba-1bbcb9d233cc_157bde90-9912-4058-88fd-6d67cd1074d9?#>>url:https://us-east-1.quicksight.aws.amazon.com/sn/accounts/764946308314/dashboards/56be8627-f564-49cb-a3ba-1bbcb9d233cc/sheets/56be8627-f564-49cb-a3ba-1bbcb9d233cc_157bde90-9912-4058-88fd-6d67cd1074d9?]]**
+
+(% style="text-align: left;" %)
+**AMZL RTW/ Austin Case Quality Dashboard: [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/671d920e-b6d7-485c-8f26-214f6fc4ef81/sheets/671d920e-b6d7-485c-8f26-214f6fc4ef81_a3b1f53d-f57d-4e0b-a1fd-0fb4d4cf07ad>>https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/671d920e-b6d7-485c-8f26-214f6fc4ef81/sheets/671d920e-b6d7-485c-8f26-214f6fc4ef81_a3b1f53d-f57d-4e0b-a1fd-0fb4d4cf07ad]]**
+
+(% style="text-align: left;" %)
+**AMZL WHS Rates Doc:  [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/0145b0b0-06d1-478d-8234-889580a8fa80/sheets/0145b0b0-06d1-478d-8234-889580a8fa80_23267336-4769-4609-a4e6-e597bcbd6d92>>https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/0145b0b0-06d1-478d-8234-889580a8fa80/sheets/0145b0b0-06d1-478d-8234-889580a8fa80_23267336-4769-4609-a4e6-e597bcbd6d92]]**
+
+(% style="text-align: left;" %)
+**AMZL Injury Slice n Dice- by Site: [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/de60472f-433a-4602-a424-8c8fd3b9e142/sheets/de60472f-433a-4602-a424-8c8fd3b9e142_1a78c404-6328-4f94-9675-6c97619329f8>>https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/de60472f-433a-4602-a424-8c8fd3b9e142/sheets/de60472f-433a-4602-a424-8c8fd3b9e142_1a78c404-6328-4f94-9675-6c97619329f8]]**
+
+(% style="text-align: left;" %)
+**First Aid, CPR and AED Procedure Compliance Dashboard: [[ https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/ac46be3e-ba32-48ba-ad6a-8de990b03024/sheets/ac46be3e-ba32-48ba-ad6a-8de990b03024_502f7ea8-3cb0-45dd-976b-066bc26ff3ba>>https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/ac46be3e-ba32-48ba-ad6a-8de990b03024/sheets/ac46be3e-ba32-48ba-ad6a-8de990b03024_502f7ea8-3cb0-45dd-976b-066bc26ff3ba]]**
+
+(% style="text-align: left;" %)
+**STM - 3 (Safety Training Matrix): [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/accounts/764946308314/dashboards/a5e51485-a5e2-499b-a931-2f9d2f33d0a7/sheets/a5e51485-a5e2-499b-a931-2f9d2f33d0a7_05ab2d16-720b-474f-bbbc-a324fa7d1eab?state=hashArgs%23&isauthcode=true>>https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/accounts/764946308314/dashboards/a5e51485-a5e2-499b-a931-2f9d2f33d0a7/sheets/a5e51485-a5e2-499b-a931-2f9d2f33d0a7_05ab2d16-720b-474f-bbbc-a324fa7d1eab?state=hashArgs%23&isauthcode=true]]**
+
+(% style="text-align: left;" %)
+**Global Learning Dashboard : [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/768e004b-15d9-44cc-bef0-c432f7ac8bfa/sheets/768e004b-15d9-44cc-bef0-c432f7ac8bfa_a90e09ba-a20b-4d3c-a019-d09534716405>>https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/768e004b-15d9-44cc-bef0-c432f7ac8bfa/sheets/768e004b-15d9-44cc-bef0-c432f7ac8bfa_a90e09ba-a20b-4d3c-a019-d09534716405]]**
+
+(% style="text-align: left;" %)
+**Critical Incident Site Readiness (CISR) Dashboard: [[https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/23710228-590f-4d89-8875-a84eacab0e2d/sheets/23710228-590f-4d89-8875-a84eacab0e2d_31d6b5a4-17d6-4134-8f81-c30c7117e87b>>https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/23710228-590f-4d89-8875-a84eacab0e2d/sheets/23710228-590f-4d89-8875-a84eacab0e2d_31d6b5a4-17d6-4134-8f81-c30c7117e87b]]**
+
+(% style="text-align: left;" %)
+**Archer : [[https:~~/~~/archer.gbcm.gso.amazon.dev/RSAarcher/default.aspx>>url:https://archer.gbcm.gso.amazon.dev/RSAarcher/default.aspx]]**
+
+(% style="text-align: left;" %)
+**AMZL Process Path Training: [[https:~~/~~/w.amazon.com/bin/view/AMZLCentralPrograms/AMZLLearningDev/Home/Content/>>url:https://w.amazon.com/bin/view/AMZLCentralPrograms/AMZLLearningDev/Home/Content/]]**
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:19.5pt" %)**Ordering Supplies**
+
+(% style="text-align: left;" %)
+**Coupa: [[https:~~/~~/amazon.coupahost.com/>>url:https://amazon.coupahost.com/]]**
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:19.5pt" %)**Drives in ABQ1 (all floors)**
+
+(% style="text-align: left;" %)
+**Please make sure to add site in section "Zone": [[https:~~/~~/kfrs-ui-na.amazon.com/>>url:https://kfrs-ui-na.amazon.com/]]**
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:19.5pt" %)**FC Maps**
+
+(% style="text-align: left;" %)
+**This will help you with type of sites across the nation: [[https:~~/~~/fcmap.topology.a2z.com/#>>url:https://fcmap.topology.a2z.com/]]**
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:19.5pt" %)**Vantage**
+
+(% style="text-align: left;" %)
+**FC Station map that tells you station, AA name and path: [[https:~~/~~/vantage.amazon.com/app/fulfillment-dashboards/station-map?customer=AMZN&warehouse=ABQ1&zones=paKivaA03&region=us-east-1&startTime=1800>>url:https://vantage.amazon.com/app/fulfillment-dashboards/station-map?customer=AMZN&warehouse=ABQ1&zones=paKivaA03&region=us-east-1&startTime=1800]]**
+
+(% style="text-align: left;" %)
+(% style="background-color:#2ecc71" %)**Vantage can help you find the associate where they are placed on floors A02 to A05. These only include Stow, Pick and Pick on PicktoRebin.**
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:19.5pt" %)**Amazon Approved Artificial Intelligence (AI)**
+
+(% style="text-align: left;" %)
+**Claude AI: [[https:~~/~~/chatops.aces.amazon.dev/>>url:https://chatops.aces.amazon.dev/]]**
+
+(% style="text-align: left;" %)
+**SAIGE: [[https:~~/~~/prod.na.safer.whs.amazon.dev/saige>>url:https://prod.na.safer.whs.amazon.dev/saige]]**
+**Amazon Q: (no longer available)**
+
+(% style="text-align: left;" %)
+**Cedric: (no longer available)**
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:19.5pt" %)**AmazonUC**
+
+(% style="text-align: left;" %)
+**Amazon Channel Guide for Slack:** [[https:~~/~~/w.amazon.com/bin/view/AmazonUC/SIGNAL/OPUS/KB/ChannelGuide/#HBecomingChannelManager>>url:https://w.amazon.com/bin/view/AmazonUC/SIGNAL/OPUS/KB/ChannelGuide/#HBecomingChannelManager]]
+
+(% style="text-align: left;" %)
+(% style="font-size:19.5pt" %)**Umbrella Dashboard**
+
+(% style="text-align: left;" %)
+**Scanning associates to learning modules for Cast training (Every quarter)**
+(% style="color:#2ecc71" %)Menu on top left, select ATA- Amazon Training Assistant, make sure to have "ABQ1" as "Enter Location ID", select correct learning module and go to "Add Trainees" to code associates:(%%) [[https:~~/~~/iad.umbrella.amazon.dev/ata/dashboard?courseId=https%253A%252F%252Fiad.prod.cms.umbrella.amazon.dev%252Fcourse%252F7a1e65b8-c094-570f-afc7-53cd97edf19f>>url:https://iad.umbrella.amazon.dev/ata/dashboard?courseId=https%253A%252F%252Fiad.prod.cms.umbrella.amazon.dev%252Fcourse%252F7a1e65b8-c094-570f-afc7-53cd97edf19f]]
+
+(% style="text-align: left;" %)
+(% style="font-size:19.5pt" %)**Learning Transcript**
+
+(% style="text-align: left;" %)
+**Log in using SSO**
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71" %)This allows you to see what training and certificate associates have completed:
+
+(% style="text-align: left;" %)
+[[https:~~/~~/learn.amazon.com/tools/support>>url:https://learn.amazon.com/tools/support]]
+
+(% style="text-align: left;" %)
+(% style="font-size:19.5pt" %)**Return To Work**
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71" %)A way to track your TLD associates or with restrictions
+
+(% style="text-align: left;" %)
+[[https:~~/~~/prod.na.rtw.whs.amazon.dev/placementsOverview/ABQ1/pendingPlacements>>url:https://prod.na.rtw.whs.amazon.dev/placementsOverview/ABQ1/pendingPlacements]]
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:19.5pt" %)**Decision Hub**
+
+(% style="text-align: left;" %)
+[[https:~~/~~/console.harmony.a2z.com/decision-hub/>>url:https://console.harmony.a2z.com/decision-hub/]]
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:19.5pt" %)**APP Launcher**
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71" %)Scanning associates to code them /Labor Track
+
+(% style="text-align: left;" %)
+[[https:~~/~~/fcmenu-iad-regionalized.corp.amazon.com/ABQ1/laborTrackingKiosk>>url:https://fcmenu-iad-regionalized.corp.amazon.com/ABQ1/laborTrackingKiosk]]
+
+(% style="text-align: left;" %)
+**Codes for Safety:**
+
+(% style="text-align: left;" %)
+SFTMISC - (SFT_OTHER/MISC)
+
+(% style="text-align: left;" %)
+MSTOP - (Remove current scanned path)
+
+(% style="text-align: left;" %)
+SFTASC - (SFT_ASSOC_SFTY_COMM)  Amazon Safety Committee
+
+(% style="text-align: left;" %)
+SFTAMNO - SFT_AMCARE_NONOCC_IN (Wellness non-occupational)
+
+(% style="text-align: left;" %)
+(% style="font-size:19.5pt" %)**Rosie**
+
+(% style="text-align: left;" %)
+**//__Notes__//**
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71" %)An artificial intelligence used to look at Austin Case errors. We as Safety Specialist need to either approve or deny what the Rosie flagged.(%%)
+[[https:~~/~~/rosie.whs.amazon.dev/>>url:https://rosie.whs.amazon.dev/]]
+
+
+(% style="text-align: left;" %)
+(% style="font-size:16.5pt" %)**Welcome for Yard Access**
+
+(% style="text-align: left;" %)
+(% style="font-family:~"Calibri~",sans-serif; font-size:11pt" %)[[https:~~/~~/welcome.gso.amazon.dev/>>url:https://welcome.gso.amazon.dev/]](%%)
+\\(% style="font-size:15.0pt" %)**American Sign Language (ASL) Interpreter Services**
+
+(% style="text-align: left;" %)
+[[https:~~/~~/amazon.awsapps.com/workdocs-amazon/index.html#/document/2c526304b49a9fb93553448810b8702f41c73133d2acf938b9b8ac5c67aec274
+\\https:~~/~~/one.propio-ls.com/>>url:https://amazon.awsapps.com/workdocs-amazon/index.html#/document/2c526304b49a9fb93553448810b8702f41c73133d2acf938b9b8ac5c67aec274]]
+\\(% style="font-size:15.0pt" %)**Amazon A to Z for your Schedule**(%%)
+[[https:~~/~~/atoz.amazon.work/shifts?ref=nv_home>>url:https://atoz.amazon.work/shifts?ref=nv_home]]
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:15.0pt" %)**The Phone Tool**
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71" %)This allows you to view leadership umbrella of who associates report to:(%%)
+[[https:~~/~~/phonetool.amazon.com/>>url:https://phonetool.amazon.com/users/jesuboru]]
+\\(% style="font-size:15.0pt" %)**GTDR History**(%%)
+(% style="color:#2ecc71" %)This allows you to view who answer the question when the dock door was GTDR. You can view the trailer photo here too.(%%)
+[[https:~~/~~/www.amazonlogistics.com/gtdr/dashboard/history?openid.assoc_handle=amazonlogistics_na&openid.claimed_id=https%3A%2F%2Fwww.amazonlogistics.com%2Fap%2Fid%2Famzn1.account.AHM5GL7CUTVD7R6QUN264HTXONFA&openid.identity=https%3A%2F%2Fwww.amazonlogistics.com%2Fap%2Fid%2Famzn1.account.AHM5GL7CUTVD7R6QUN264HTXONFA&openid.mode=id_res&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.op_endpoint=https%3A%2F%2Fwww.amazonlogistics.com%2Fap%2Fsignin&openid.response_nonce=2025-04-12T19%3A10%3A28Z-4950720042068389183&openid.return_to=https%3A%2F%2Fwww.amazonlogistics.com%2Fgtdr%2Fdashboard%2Fhistory&openid.signed=assoc_handle%2Cclaimed_id%2Cidentity%2Cmode%2Cns%2Cop_endpoint%2Cresponse_nonce%2Creturn_to%2Cns.pape%2Cpape.auth_policies%2Cpape.auth_time%2Csigned&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.auth_policies=http%3A%2F%2Fschemas.openid.net%2Fpape%2Fpolicies%2F2007%2F06%2Fnone&openid.pape.auth_time=2025-04-12T19%3A10%3A27Z&openid.sig=aHuIxxbO00oMPleeXwsI6CeqeNUW%2FZN4KERxoWbKUMU%3D&serial=>>url:https://www.amazonlogistics.com/gtdr/dashboard/history?openid.assoc_handle=amazonlogistics_na&openid.claimed_id=https%3A%2F%2Fwww.amazonlogistics.com%2Fap%2Fid%2Famzn1.account.AHM5GL7CUTVD7R6QUN264HTXONFA&openid.identity=https%3A%2F%2Fwww.amazonlogistics.com%2Fap%2Fid%2Famzn1.account.AHM5GL7CUTVD7R6QUN264HTXONFA&openid.mode=id_res&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.op_endpoint=https%3A%2F%2Fwww.amazonlogistics.com%2Fap%2Fsignin&openid.response_nonce=2025-04-12T19%3A10%3A28Z-4950720042068389183&openid.return_to=https%3A%2F%2Fwww.amazonlogistics.com%2Fgtdr%2Fdashboard%2Fhistory&openid.signed=assoc_handle%2Cclaimed_id%2Cidentity%2Cmode%2Cns%2Cop_endpoint%2Cresponse_nonce%2Creturn_to%2Cns.pape%2Cpape.auth_policies%2Cpape.auth_time%2Csigned&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.auth_policies=http%3A%2F%2Fschemas.openid.net%2Fpape%2Fpolicies%2F2007%2F06%2Fnone&openid.pape.auth_time=2025-04-12T19%3A10%3A27Z&openid.sig=aHuIxxbO00oMPleeXwsI6CeqeNUW%2FZN4KERxoWbKUMU%3D&serial=]]
+\\(% style="font-size:15.0pt" %)**GTDR Docking and Releasing**(%%)
+(% style="color:#2ecc71" %)This allows you to view dock door status if it is "Docked' or "Not Docked". It allows you to cancel the TDR and start TDR too.(%%)
+[[https:~~/~~/www.amazonlogistics.com/gtdr/checklist/locations>>url:https://www.amazonlogistics.com/gtdr/checklist/locations]]
+
+(% style="text-align: left;" %)
+(% style="font-size:15.0pt" %)**Workers' Compensation Form (Online)**
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71" %)This is the first step to filing a worker's compensation claim
+
+(% style="text-align: left;" %)
+[[https:~~/~~/claims.risk.amazon.dev/workers-compensation/claim-intake-form>>url:https://claims.risk.amazon.dev/workers-compensation/claim-intake-form]]
+\\(% style="font-size:15.0pt" %)**Global Security Operations Center (GSOC) Phone number**
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71" %)Safety Specialist, On-Site Medical Representative or Ops will need to call GSOC when we activate any EMS services.
+
+(% style="text-align: left;" %)
+1-877-426-2966
+
+
+(% style="text-align: left;" %)
+(% style="font-size:15.0pt" %)**Security Operations Center (GSOC) Phone number**
+
+(% style="text-align: left;" %)
+1-877-781-2416
+
+
+(% style="text-align: left;" %)
+(% style="font-size:16.5pt" %)**TrueWeather**
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71" %)This is the for weather updates
+
+(% style="text-align: left;" %)
+[[http:~~/~~/amazon.truewx.com/>>url:http://amazon.truewx.com/]]
+
+(% style="text-align: left;" %)
+(% style="font-size:16.5pt" %)**Kepler51**
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71" %)This is the for weather updates if the site has yard open or close.
+
+(% style="text-align: left;" %)
+[[https:~~/~~/us.kepler51.com/facilitymonitoring/#/lightningalert/ABQ1?activeComponent=Facility+Popup>>url:https://us.kepler51.com/facilitymonitoring/#/lightningalert/ABQ1?activeComponent=Facility+Popup]]
+
+(% style="text-align: left;" %)
+(% style="font-size:16.5pt" %)**ADAPT Feeback Templates for NAFC**
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71" %)This comprehensive resource helps all team members identify and properly document site violations, while serving as a template for PxT and managers when entering feedback write-ups.(%%)
+[[https:~~/~~/w.amazon.com/bin/view/NA_Ops_PXT/CorrectiveAction/NACF_FeedbackTemplates>>url:https://w.amazon.com/bin/view/NA_Ops_PXT/CorrectiveAction/NACF_FeedbackTemplates]]
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:16.5pt" %)**PerfectMile**
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71; font-size:10.5pt" %)First time users, please select on "Choose your business" . On the drop down choose "GCF - ARS".
+
+(% style="text-align: left;" %)
+(% style="font-size:12px" %)[[https:~~/~~/perfectmile.a2z.com/reviews?profileBusiness=GCF_ARS_HVE&profileRegion=NA&profileCountry=US&periodicity=DAILY&startDate=2025-11-17&scopeType=station&scopeValue=ABQ1&drilldowns=%5B%5D&visualization=card&pageFilters=%7B%22filters%22%3A%7B%22reviews%22%3A%7B%22business%22%3A%5B%22AFC%22%5D%2C%22location_sub_type%22%3A%5B%22AR+Sortable%22%5D%7D%7D%7D>>https://perfectmile.a2z.com/reviews?profileBusiness=GCF_ARS_HVE&profileRegion=NA&profileCountry=US&periodicity=DAILY&startDate=2025-11-17&scopeType=station&scopeValue=ABQ1&drilldowns=%5B%5D&visualization=card&pageFilters=%7B%22filters%22%3A%7B%22reviews%22%3A%7B%22business%22%3A%5B%22AFC%22%5D%2C%22location_sub_type%22%3A%5B%22AR+Sortable%22%5D%7D%7D%7D]]
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:16.5pt" %)**Document(s)**
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71" %)This document is called__ **ABQ1 WHS Tracker**__. It has the following as of 1/16/2026 tabs:
+
+(% style="text-align:left" %)
+1. (% style="color:#8e44ad" %)WHS Schedule
+1. (% style="color:#8e44ad" %)WHS Office Calendar
+1. (% style="color:#8e44ad" %)Policies
+1. (% style="color:#8e44ad" %)Safety Team Projects
+1. (% style="color:#8e44ad" %)WHS SET Schedule
+
+(% style="text-align: left;" %)
+[[https:~~/~~/amazon-my.sharepoint.com/:x:/r/personal/chadrhar_amazon_com/_layouts/15/Doc.aspx?sourcedoc=%7B1DA3B704-4453-4B05-AC6B-ACACE5961B5A%7D&file=ABQ1%20WHS%20Tracker%20(1).xlsx&fromShare=true&action=default&mobileredirect=true>>https://amazon-my.sharepoint.com/:x:/r/personal/chadrhar_amazon_com/_layouts/15/Doc.aspx?sourcedoc=%7B1DA3B704-4453-4B05-AC6B-ACACE5961B5A%7D&file=ABQ1%20WHS%20Tracker%20(1).xlsx&fromShare=true&action=default&mobileredirect=true]]
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71" %)This document is called __** Policy Holders**__. It has the following as of 1/16/2026 tabs:
+
+(% style="text-align:left" %)
+1. (% style="color:#8e44ad" %)Policies
+1. (% style="color:#8e44ad" %)Safety Team Goals
+
+(% style="text-align: left;" %)
+[[https:~~/~~/amazon-my.sharepoint.com/:x:/r/personal/kayhurd_amazon_com/_layouts/15/Doc.aspx?sourcedoc=%7B73A013F0-A112-4CC3-B7DC-E983DEFEA356%7D&file=Policy%20Holders.xlsx&fromShare=true&action=default&mobileredirect=true>>https://amazon-my.sharepoint.com/:x:/r/personal/kayhurd_amazon_com/_layouts/15/Doc.aspx?sourcedoc=%7B73A013F0-A112-4CC3-B7DC-E983DEFEA356%7D&file=Policy%20Holders.xlsx&fromShare=true&action=default&mobileredirect=true]]
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71" %)This document is called __**1-1 Monthly Input**__. It has the following as of 1/16/2026 tabs:
+
+(% style="text-align: left;" %)
+[[https:~~/~~/amazon-my.sharepoint.com/personal/chadrhar_amazon_com/_layouts/15/Doc.aspx?sourcedoc={cbe4e6da-77ad-41dc-acd0-565cb47412c4}&action=edit&wd=target%28Engage%202026.one%7C79284aad-1063-42b6-9a0a-9179fbf35b49%2FJanuary%7Cdffbd2ea-ab7e-470f-8243-085ea3898f31%2F%29&wdorigin=NavigationUrl>>https://amazon-my.sharepoint.com/personal/chadrhar_amazon_com/_layouts/15/Doc.aspx?sourcedoc={cbe4e6da-77ad-41dc-acd0-565cb47412c4}&action=edit&wd=target%28Engage%202026.one%7C79284aad-1063-42b6-9a0a-9179fbf35b49%2FJanuary%7Cdffbd2ea-ab7e-470f-8243-085ea3898f31%2F%29&wdorigin=NavigationUrl]]
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:15.0pt" %)**Minerva**
+
+(% style="text-align: left;" %)
+(% style="color:#2ecc71" %)This site allows us to track or access training reports done for ABQ1. 
+
+(% style="text-align: left;" %)
+[[https:~~/~~/minerva.whs.amazon.dev/trainingreport/nareport>>url:https://minerva.whs.amazon.dev/trainingreport/nareport]]
+
+
+
+(% style="text-align: left;" %)
+(% style="font-size:16.5pt" %)**Party Rock**
+
+(% style="text-align: left;" %)
+(% style="background-color:#2ecc71" %) This tool helps experienced safety investigators and report analysts evaluate investigation reports for serious incidents, focusing on root cause analysis and corrective action development. Upload the most recent version of the WHS Incident Reporting and Investigation Procedure (Global), paste your Serious Incident Investigation, and receive a comprehensive analysis(% style="background-color:#2ecc71; color:#2ecc71" %). 
+
+(% style="text-align: left;" %)
+[[https:~~/~~/internal.partyrock.aws.dev/u/pffreiss/oeLkvQ0EA/Serious-Incident-Investigation-Analysis-Tool-V2>>url:https://internal.partyrock.aws.dev/u/pffreiss/oeLkvQ0EA/Serious-Incident-Investigation-Analysis-Tool-V2]]
+
+
+(% style="text-align: left;" %)
+(% style="font-size:22px" %)**WHS Specialist Standard of Work Checklist **
+
+(% style="text-align: left;" %)
+[[https:~~/~~/src.bynder.com/guidelines/guide/acdae489-5bb3-4c58-bd01-8dedd4f21e1e/page/8cfab6a3-6df9-4cca-a3be-d7b8e7d0ed24>>url:https://src.bynder.com/guidelines/guide/acdae489-5bb3-4c58-bd01-8dedd4f21e1e/page/8cfab6a3-6df9-4cca-a3be-d7b8e7d0ed24]]
+
+
+(% style="text-align: left;" %)
+(% style="font-size:22px" %)**Concentra**
+
+(% style="text-align: left;" %)
+[[https:~~/~~/keycloak.selectmedical.com/auth/realms/ConcentraCustomerPortal/protocol/openid-connect/auth?response_type=code&client_id=portal_app&redirect_uri=https%3A%2F%2Fportal.concentra.com%2Fsso%2Flogin?timestamp%3D1726833010017&state=09e6413d-2ebc-4c90-8246-a021ebed4720&login=true&scope=openid>>url:https://keycloak.selectmedical.com/auth/realms/ConcentraCustomerPortal/protocol/openid-connect/auth?response_type=code&client_id=portal_app&redirect_uri=https%3A%2F%2Fportal.concentra.com%2Fsso%2Flogin?timestamp%3D1726833010017&state=09e6413d-2ebc-4c90-8246-a021ebed4720&login=true&scope=openid]]
+
+
+(% style="text-align: left;" %)
+**E-mail list: [[https:~~/~~/email-list.amazon.com/email-list/email-list.mhtml?action=search&name=dho3-safety>>https://email-list.amazon.com/email-list/email-list.mhtml?action=search&name=dho3-safety]]**
+
+(% style="text-align: left;" %)
+(% style="font-size:22px" %)**Rally Point (roster)**
+
+(% style="text-align: left;" %)
+[[https:~~/~~/rallypoint.gso.amazon.dev/osrw>>url:https://rallypoint.gso.amazon.dev/osrw]]
+
+(% style="text-align: left;" %)
+(% style="font-size:22px" %)**Facility Manager**
+
+(% style="text-align: left;" %)
+[[https:~~/~~/facman.guardian.amazon.dev/dashboard/facilityPage#siteId=50c63c03-88e0-4796-8225-79b485069d94>>url:https://facman.guardian.amazon.dev/dashboard/facilityPage#siteId=50c63c03-88e0-4796-8225-79b485069d94]]
+\\(% style="font-size:22px" %)**Zip Before Pick Quip (needs to be posted in non-negotiable chat before 12 pm)**
+
+(% style="text-align: left;" %)
+[[https:~~/~~/quip-amazon.com/jK41ACVrEhSj/Zip-Before-Pick-Hou-Pilot#temp:C:KUHfc651a1f0e6840579e9242e01>>https://quip-amazon.com/jK41ACVrEhSj/Zip-Before-Pick-Hou-Pilot#temp:C:KUHfc651a1f0e6840579e9242e01]]
+\\(% style="font-size:22px" %)**Heat Stress Checklist**(%%)
+(% style="font-size:14px" %)[[https:~~/~~/amazon-my.sharepoint.com/:x:/p/libbyk/IQA61g75NQHFToK-YSzFzR1lAYSuV6YRn8zDgtcZ5AyB7-c>>https://amazon-my.sharepoint.com/:x:/p/libbyk/IQA61g75NQHFToK-YSzFzR1lAYSuV6YRn8zDgtcZ5AyB7-c]]
+
+(% style="text-align: left;" %)
+(% style="font-size:22px" %)**West No Nonsense Nine Tracking**
+
+(% style="text-align: left;" %)
+[[(% style="font-size:14px" %)https:~~/~~/quip-amazon.com/Qte2Apajwjar/West-No-Nonsense-Nine-Tracking#temp:C:fDGa8b24995bb5a49e7ab9037a25>>https://quip-amazon.com/Qte2Apajwjar/West-No-Nonsense-Nine-Tracking#temp:C:fDGa8b24995bb5a49e7ab9037a25]](%%)
+\\(% style="font-size:22px" %)**Region your site belongs to..**(%%)
+\\[[(% style="font-size:14px" %)https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/accounts/764946308314/dashboards/c615a5b7-773e-4104-828c-f8eae3c15c9d?directory_alias=amazonbi&sso_login=true#>>https://quip-amazon.com/Qte2Apajwjar/West-No-Nonsense-Nine-Tracking#temp:C:fDGa8b24995bb5a49e7ab9037a25]](%%)
+(% style="font-size:22px" %)**DHO3 Emergency Response Plan**(%%)
+[[https:~~/~~/archer.gbcm.gso.amazon.dev/RSAarcher/apps/ArcherApp/Home.aspx?requestUrl=..%2fGenericContent%2fRecord.aspx%3fid%3d1507366%26moduleId%3d390&code=#>>url:https://archer.gbcm.gso.amazon.dev/RSAarcher/apps/ArcherApp/Home.aspx?requestUrl=..%2fGenericContent%2fRecord.aspx%3fid%3d1507366%26moduleId%3d390&code=#]]
+\\First Aid Injury Rate
+Lost Time Incident (meaning Recordable injury where an AA has to remain out of work completely for a certain amount of time)
+DAFW- Days away from work
+SIR- Serious Injury Rate
+
+
+(% style="text-align: left;" %)
+(% style="font-size:22px" %)**Texas Drill Tracker**(%%)
+(% style="font-size:16px" %)**[[https:~~/~~/quip-amazon.com/XJbfAWD9oaFa/Texas-Drill-Tracker>>https://quip-amazon.com/XJbfAWD9oaFa/Texas-Drill-Tracker]]**(%%)
+\\(% style="font-size:22px" %)**May Stormwater Blitz Sweep Challenge**(%%)
+**[[(% style="font-size:18px" %)https:~~/~~/quip-amazon.com/fIaGAuwxokXF/May-Stormwater-Blitz-Clean-Sweep-Challenge-West-Region-Leaderboard>>https://quip-amazon.com/fIaGAuwxokXF/May-Stormwater-Blitz-Clean-Sweep-Challenge-West-Region-Leaderboard]](%%)
+\\(% style="font-size:22px" %)OTR (On The Road) Metrics(%%)
+[[(% class="wikiinternallink wikiinternallink wikiinternallink wikiinternallink" style="font-size:16px" %)https:~~/~~/us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/41048fea-874b-4255-a400-a9995a793aca/sheets/41048fea-874b-4255-a400-a9995a793aca_2c3a55b6-1704-4a0e-89c8-ae4adc1b05cb?sso_login=true#>>https://us-east-1.quicksight.aws.amazon.com/sn/account/amazonbi/dashboards/41048fea-874b-4255-a400-a9995a793aca/sheets/41048fea-874b-4255-a400-a9995a793aca_2c3a55b6-1704-4a0e-89c8-ae4adc1b05cb?sso_login=true#]](%%)
+\\(% style="font-size:22px" %)DHO3 ASANA(%%)**
+[[https:~~/~~/app.asana.com/1/8442528107068/project/1214066903248545/task/1214066903400147>>url:https://app.asana.com/1/8442528107068/project/1214066903248545/task/1214066903400147]]
+
+
+(% style="text-align: left;" %)
+(% style="font-size:22px" %)**Zip Before Pick (new version on Sharepoint)**
+
+(% style="text-align: left;" %)
+[[https:~~/~~/amazon.sharepoint.com/:x:/r/sites/HoustonOneStopShop/_layouts/15/Doc.aspx?sourcedoc=%7BCE89BE2B-AC2E-4D01-B161-DF45BB23B95D%7D&file=Zip%20Before%20Pick-Houston.xlsx&action=default&mobileredirect=true>>url:https://amazon.sharepoint.com/:x:/r/sites/HoustonOneStopShop/_layouts/15/Doc.aspx?sourcedoc=%7BCE89BE2B-AC2E-4D01-B161-DF45BB23B95D%7D&file=Zip%20Before%20Pick-Houston.xlsx&action=default&mobileredirect=true]]
+)))
+)))
+)))
+)))
